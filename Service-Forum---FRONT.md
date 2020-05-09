@@ -5,9 +5,10 @@
 
     - Story 1 : En tant qu’ « utilisateur », je peux poster un message sur un channel.
 
-        L'objectif est atteint. En effet un text-area est disponible dans l'interface afin de pouvoir écrire un message ainsi qu'un bouton envoyer pour le poster.
+        L'objectif est atteint. En effet un text-area est disponible dans l'interface 
+afin de pouvoir écrire un message ainsi qu'un bouton envoyer pour le poster.
 
-![](<img width="273" alt="Capture" src="https://user-images.githubusercontent.com/59609398/81470149-813eb780-91e9-11ea-8850-1bc7a85716fe.PNG">)
+![](https://user-images.githubusercontent.com/59609398/81470149-813eb780-91e9-11ea-8850-1bc7a85716fe.PNG")
 
               
 
