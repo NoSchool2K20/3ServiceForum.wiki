@@ -33,7 +33,7 @@ L'implémentation de cette fonctionnalité a été modifiée en accord avec le c
 
 L'utilisateur possède un icon "trash" sur les messages qu'il a posté qui lui permette de le supprimer.
 
-<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture4.PNG" height="100" width="150" align="center">
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture4.PNG" height="100" width="250" align="center">
 
 
    - Story 5 : En tant qu’ « utilisateur », je peux « approuver » un message d’un autre utilisateur, à l’image d’un like FB, Twitter ou Reddit.
