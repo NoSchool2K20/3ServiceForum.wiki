@@ -45,7 +45,7 @@ Voici un message qui n'a pas encore été approuvé:
 
 Voici le message quand l'utilisateur l'approuve, nous voyons que le nombre "d'approuvements" a augmenté:
 
-<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture6.PNG" height="100" width="250" align="center">
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture7.PNG" height="100" width="250" align="center">
 
 
    -  Story 6 : En tant qu’ « utilisateur », je peux annuler un de mes « approuver » sur un message d’un autre utilisateur, à l’image d’un like FB, Twitter ou Reddit. A noter qu’il s’agit de supprimer un de mes « approuver » et non de « désapprouver ».
