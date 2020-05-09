@@ -7,12 +7,17 @@
        
        L'objectif est atteint. En effet un text-area est disponible dans l'interface afin de pouvoir écrire un message               ainsi qu'un bouton envoyer pour le poster.
 
-
-
-    - Story 1 : En tant qu’ « utilisateur », je peux poster un message sur un channel.
-        L'objectif est atteint. En effet un text-area est disponible dans l'interface 
-afin de pouvoir écrire un message ainsi qu'un bouton envoyer pour le poster.
 <img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture.PNG" height="200" width="150" align="center">
+
+
+
+
+
+
+
+
+
+
 
               
 
