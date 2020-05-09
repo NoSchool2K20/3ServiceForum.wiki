@@ -80,9 +80,10 @@ Au long du développement nous nous sommes aperçus que les messages nous venait
 ### Tests Cypress
 
 ### Liens utiles
-     - Vous trouverez ici toute la documentation de la partie back
 
-     - Vous trouverez ici la documentation intégration de composants du front
+    - Vous trouverez ici toute la documentation de la partie back.
+
+    - Vous trouverez ici la documentation intégration de composants du front
 
  
 ## Bilan projet
