@@ -30,6 +30,12 @@ L'implémentation de cette fonctionnalité a été modifiée en accord avec le c
 
 
    - Story 4 : En tant qu’ « utilisateur », je peux supprimer mes propres messages.
+
+L'utilisateur possède un icon "trash" sur les messages qu'il a posté qui lui permette de le supprimer.
+
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture4.PNG" height="100" width="150" align="center">
+
+
    - Story 5 : En tant qu’ « utilisateur », je peux « approuver » un message d’un autre utilisateur, à l’image d’un like FB, Twitter ou Reddit.
    -  Story 6 : En tant qu’ « utilisateur », je peux annuler un de mes « approuver » sur un message d’un autre utilisateur, à l’image d’un like FB, Twitter ou Reddit. A noter qu’il s’agit de supprimer un de mes « approuver » et non de « désapprouver ».
 
