@@ -26,7 +26,7 @@
 
     L'implémentation de cette fonctionnalité a été modifiée en accord avec le client. En effet techniquement cela est             assez compliqué, nous avons donc opté pour un bouton raffraîchir qui permet d'actualiser la liste des messages du channel.
 
-<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture3.PNG" height="200" width="150" align="center">
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture3.PNG" height="100" width="150" align="center">
 
 
    - Story 4 : En tant qu’ « utilisateur », je peux supprimer mes propres messages.
