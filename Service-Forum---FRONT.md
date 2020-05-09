@@ -14,7 +14,9 @@
 <img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture1.PNG
 " height="200" width="150" align="center">
 
-   - Story 2 : En tant qu’ « utilisateur », je consulter un channel.  L'utilisateur peut se connecter à un channel qui a était préalablement créé. Sur cet exemple nous voyons qu'il se connecte au channel POO et peut parcourir tous les messages de ce channel.
+   - Story 2 : En tant qu’ « utilisateur », je consulter un channel.  L'utilisateur peut se connecter à un channel qui a était préalablement créé.
+
+   Sur cet exemple nous voyons qu'il se connecte au channel POO et peut parcourir tous les messages de ce channel.
    Une entête l'informe du channel et un slider permet de parcourir les messages.
 
 <img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture2.PNG" height="200" width="150" align="center">
