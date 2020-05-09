@@ -58,30 +58,52 @@ L'utilisateur peut si il le souhaite supprimer un "approuver" d'un des messages 
 
 L'application est fonctionnelle et s'intègre au projet principal en tant que composant de cette forme:
 
-                   ****<Forum titleCours={channel} user={token}/>
+                   ****<Forum titleCours={channel} user={token}/>****
 
 L'objectif est donc pour nous atteint à 90%. Nous avons dû trouver une solution de contournement pour une seule user story.
 
+## Qualité du projet
+### Pilotage et communication
 
-- Ce que vous avez mis en place pour assurer la qualité du projet sur l'ensemble des axes vus ensemble, en fonction de la pertinence pour chaque projet. 
-                          - une partie front avec communication exemple : le contrat d interface / listing des routes /
-                           début de projet localhost ensuite demande de route au back
-                           typage
-                           documentation api back
-                           documentation intégration de composants
-                           demander retourner nouveau first(explique pour l utilisateur ce n'était pas cohérent car les nouveaux messages étaient à la fin
-                           gestion des droits côté front( icone poubelle que pour les messages de l utilisateur connecté/ liker/disliker que les messages qui ne sont pas les siens)
-                   tests automatisés cypress
+Afin d'être productif et organisé nous avons différencier la partie front et back de la partie Forum.
+Nous avons donc défini ensemble le typage de l'élément essentiel qui est le message ainsi que les différentes routes qui allaient être nécessaires. 
+Nos collègues back ont pu ainsi définir un contrat d'interface que nous avons intégré dans la partie front.
+Nous avons démarré la partie front en localhost, dans l'attente de l'adresse serveur qui hébergerait la partie back.
+Au long du développement nous nous sommes aperçus que les messages nous venait des plus ancien au plus récent. Cela nous a semblé, en terme d'expérience utilisateur, peu confortable car il fallait défiler jusqu'au dernier messages pour pouvoir voir les plus récents. Nous avons donc demandé à nos collègues de modifier le résultat de la requête afin que ce soient triés des messages les plus récents aux plus anciens.
 
-              Bilan projet:
-                  -Difficultés ( deux versions, essayer de passer script sur la nouvelle ça n'a fonctionné, donc nous sommes repartis d'un nouveau projet en essayer au maximum de reprendre les fonctions de la version 1
-)   - quel était le problème version 1 =< solutions trouvées
-                - diffcultés montée en compétence sur reason react !!!!!!!!!!!!!!!!!!!!!!
-                - les enjeux
-                - les réussites
-                - conclusion
+### Gestion des droits
+
+   - Nous voyons que seuls l'utilisateur qui a posté un message peut le supprimer.
+   - Seuls les messages qu'un utilisateur n'a pas posté pourront être approuver ou plus approuver.
 
 
+### Tests Cypress
+
+### Liens utiles
+     - Vous trouverez ici toute la documentation de la partie back
+
+     - Vous trouverez ici la documentation intégration de composants du front
+
+ 
+## Bilan projet
+### Enjeux
+
+La partie Front de ce forum est son interface. Nous nous devions de respecter les demandes fonctionnelles autant que de fournir à l'utilisateur une bonne ergonomie et un confort d'utilisation. 
+
+### Difficultés
+     - La principale difficulté de ce projet a été la montée en compétences sur le langage ReasonReact.
+
+     - Nous avions dans un premier temps créer une première version du Front qui utilisait une dépendance deprecated. Après de nombreuses recherches nous avons trouvé un script qui potentiellement aurait pu faire l'upgrade. Malheureusement ceci n'a pas fonctionné. Nous nous sommes donc résolus à partir d'un nouveau projet en essayant de reprendre au maximum les fonctions de la version 1.
+
+### Réussites
+    - Celles-ci furent nombreuses, à chaque user story fonctionelles ce fut un accomplissement pour nous.
+
+## Conclusion 
+
+Nous ne partions pas très sereines sur ce projet. Notre peur du langage a été un frein pour son bon déroulement.          
+                  
+          
+                
 
 
 
@@ -91,18 +113,8 @@ L'objectif est donc pour nous atteint à 90%. Nous avons dû trouver une solutio
 
 
 
-# Service Forum : 
-FRONT : DASILVA Elsa - LAPAUW Elise 
 
-BACK : RAMUS Lukas - VANMARCKE Timothée
 
-# Réalisations : 
-
-# Problématiques : 
-## Intégration au Front
-### 1ère version
-
-### 2ème version
 
 
 
