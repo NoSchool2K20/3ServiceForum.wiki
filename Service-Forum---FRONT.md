@@ -37,6 +37,15 @@ L'utilisateur possède un icon "trash" sur les messages qu'il a posté qui lui p
 
 
    - Story 5 : En tant qu’ « utilisateur », je peux « approuver » un message d’un autre utilisateur, à l’image d’un like FB, Twitter ou Reddit.
+
+L'utilisateur peut si il le souhaite approuvé un message d'un autre utilisateur. Pour cela un icon "coeur" est présent sur le message. Si il est noir c'est qu'il n'a pas approuvé le message et si il est rouge c'est qu'il l'a approuvé.
+Voici un message qui n'a pas encore été approuvé:
+
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture5.PNG" height="100" width="250" align="center">
+
+Voici le message quand l'utilisateur l'approuve:
+
+
    -  Story 6 : En tant qu’ « utilisateur », je peux annuler un de mes « approuver » sur un message d’un autre utilisateur, à l’image d’un like FB, Twitter ou Reddit. A noter qu’il s’agit de supprimer un de mes « approuver » et non de « désapprouver ».
 
 
