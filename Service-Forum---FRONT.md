@@ -53,16 +53,15 @@ Voici le message quand l'utilisateur l'approuve, nous voyons que le nombre "d'ap
 L'utilisateur peut si il le souhaite supprimer un "approuver" d'un des messages qu'il a approuvé. En effet en cliquant de nouveau sur le coeur rouge(car le message a été approuvé par lui), le coeur devient noir et le nombre "d'approuvements" diminue. 
 
 <img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture5.PNG" height="100" width="250" align="center">
+          - 
+### Conclusion du bilan fonctionnel
 
+L'application est fonctionnelle et s'intègre au projet principal en tant que composant de cette forme:
 
+                   ****<Forum titleCours={channel} user={token}/>
 
-Le bilan projet (objectif atteints, partiellement atteint, solution de contournement, etc...)
+L'objectif est donc pour nous atteint à 90%. Nous avons dû trouver une solution de contournement pour une seule user story.
 
-          -us atteintes front poster ok consulter 
-          - pas atteinte raffraichir automatique
-          - supprimer ok liker ok disliker ok
-          - appli fonctionnelle  /completement  integrée dans l appli générale 
-          - objectifs 90 atteint reste raffraichir automatique
 
 - Ce que vous avez mis en place pour assurer la qualité du projet sur l'ensemble des axes vus ensemble, en fonction de la pertinence pour chaque projet. 
                           - une partie front avec communication exemple : le contrat d interface / listing des routes /
