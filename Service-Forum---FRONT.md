@@ -1,10 +1,36 @@
 - Le bilan projet (objectif atteints, partiellement atteint, solution de contournement, etc...)
+
+          -us atteintes front poster ok consulter 
+          - pas atteinte raffraichir automatique
+          - supprimer ok liker ok disliker ok
+          - appli fonctionnelle  /completement  integrée dans l appli générale 
+          - objectifs 90 atteint reste raffraichir automatique
+
 - Ce que vous avez mis en place pour assurer la qualité du projet sur l'ensemble des axes vus ensemble, en fonction de la pertinence pour chaque projet. 
-C'est à dire en terme de gestion de projet (pilotage, gestion des risques, ...),  en terme de réalisation logicielle (typage, tests unitaires, tests de propriété, sketchbook, ...), en terme d'intégration (tests d'intégration, documentations d'API, documentation d'intégration de composants, ...) et en terme d'exploitation (CI/CD, PaaS, environnement immutables, tests, ...)
-Donc en terme de livrable, j'attend pour le 12 mai 2020 :
-- La livraison de vos repository Github dans l'organisation NoSchool2K20 
-- Le déploiement d'une solution intégrée et la fourniture des URL pour tester
-- La livraison de la synthèse, sous la forme d'un Wiki par projet (utilisez le wiki github du repo contenant les sources)
+                          - une partie front avec communication exemple : le contrat d interface / listing des routes /
+                           début de projet localhost ensuite demande de route au back
+                           typage
+                           documentation api back
+                           documentation intégration de composants
+                           demander retourner nouveau first(explique pour l utilisateur ce n'était pas cohérent car les nouveaux messages étaient à la fin
+                           gestion des droits côté front( icone poubelle que pour les messages de l utilisateur connecté/ liker/disliker que les messages qui ne sont pas les siens)
+                   tests automatisés cypress
+
+              Bilan projet:
+                  -Difficultés ( deux versions, essayer de passer script sur la nouvelle ça n'a fonctionné, donc nous sommes repartis d'un nouveau projet en essayer au maximum de reprendre les fonctions de la version 1
+)   - quel était le problème version 1 =< solutions trouvées
+                - diffcultés montée en compétence sur reason react !!!!!!!!!!!!!!!!!!!!!!
+                - les enjeux
+                - les réussites
+                - conclusion
+
+
+
+
+
+
+
+
 
 
 
