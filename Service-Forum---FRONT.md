@@ -8,8 +8,7 @@
         L'objectif est atteint. En effet un text-area est disponible dans l'interface 
 afin de pouvoir écrire un message ainsi qu'un bouton envoyer pour le poster.
 
-![](https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture.PNG)|x{height}200px
-
+![](https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture.PNG=150x250)
               
 
 
