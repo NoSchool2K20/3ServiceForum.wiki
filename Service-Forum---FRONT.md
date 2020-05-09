@@ -10,6 +10,12 @@
 <img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture.PNG" height="200" width="150" align="center">
 
 
+    Voici le résultat après le click au bouton envoyer:
+
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/Capture1.PNG
+" height="200" width="150" align="center">
+
+
 
 
 
