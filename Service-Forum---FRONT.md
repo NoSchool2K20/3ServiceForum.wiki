@@ -102,11 +102,7 @@ La partie Front de ce forum est son interface. Nous nous devions de respecter le
 ## Conclusion 
 
 Nous ne partions pas très sereines sur ce projet. Notre peur du langage a été un frein pour son bon déroulement.
-Nous avons néanmoins persévéré et avons pu aboutir à une réalisation dont nous sommes très satisfaites.          
-                  
-          
-                
-
+Nous avons néanmoins persévéré et avons pu aboutir à une réalisation dont nous sommes très satisfaites.  
 
 
 
