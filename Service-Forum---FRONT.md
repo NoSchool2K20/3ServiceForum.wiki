@@ -98,9 +98,9 @@ Exécution du scénario :
 
 ### Liens utiles
 
-    - Vous trouverez ici toute la documentation de la partie back.
+Vous trouverez [ici](https://github.com/NoSchool2K20/3ServiceForum_Back/wiki)toute la documentation de la partie back.
 
-    - Vous trouverez ici la documentation intégration de composants du front
+Vous trouverez [ici](https://github.com/NoSchool2K20/3ServiceForum#int%C3%A9gration-du-projet-en-forme-de-composant)la documentation intégration de composants du front
 
  
 ## Bilan projet
