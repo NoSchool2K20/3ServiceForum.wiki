@@ -79,6 +79,22 @@ Au long du développement nous nous sommes aperçus que les messages nous venait
 
 ### Tests Cypress
 
+Cypress est un framework de test automatisé permettant de reproduire des scénarii utilisateur afin de vérifier l'application fonctionne correctement, et permet d'éviter les non regressions lors du développement. Il exécute de manière automatisée diverses actions et valide les comportements attendus. 
+
+Dans notre implémentation nous avons simulé un parcours utilisateur classique, validant les user stories réalisées.
+1. Poster un message contenant "Test Message Cypress"
+2. Vérifier que ce message est bien ajouté à la liste des messages
+3. liker un commentaire d'un autre utilisateur
+4. Vérifier que le nombre de like a bien augmenté
+5. supprimer le like sur ce commentaire
+6. Vérifier que le nombre de like a diminué
+7. Supprimer le message posté préédemment
+8. Vérifier qu'il n'apparait plus
+
+Exécution du scénario : 
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/testcypress.PNG" height="200" width="150" align="center">
+
+
 ### Liens utiles
 
     - Vous trouverez ici toute la documentation de la partie back.
