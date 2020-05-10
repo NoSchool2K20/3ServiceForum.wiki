@@ -99,9 +99,9 @@ Exécution du scénario :
 
 ### Liens utiles
 
-Vous trouverez [ici](https://github.com/NoSchool2K20/3ServiceForum_Back/wiki)toute la documentation de la partie back.
+Vous trouverez [ici](https://github.com/NoSchool2K20/3ServiceForum_Back/wiki) toute la documentation de la partie back.
 
-Vous trouverez [ici](https://github.com/NoSchool2K20/3ServiceForum#int%C3%A9gration-du-projet-en-forme-de-composant)la documentation intégration de composants du front
+Vous trouverez [ici](https://github.com/NoSchool2K20/3ServiceForum#int%C3%A9gration-du-projet-en-forme-de-composant) la documentation intégration de composants du front
 
  
 ## Bilan projet
@@ -112,15 +112,17 @@ La partie Front de ce forum est son interface. Nous nous devions de respecter le
 ### Difficultés
 La principale difficulté de ce projet a été la montée en compétences sur le langage ReasonReact.
 
-Nous avions dans un premier temps créer une première version du Front qui utilisait une dépendance deprecated. Après de nombreuses recherches nous avons trouvé un script qui potentiellement aurait pu faire l'upgrade. Malheureusement ceci n'a pas fonctionné. Nous nous sommes donc résolus à partir d'un nouveau projet en essayant de reprendre au maximum les fonctions de la version 1.
+Nous avions dans un premier temps créer une première version du Front qui utilisait une dépendance dépréciée (JSX 2). Tout fonctionnait en local, mais la partie Front (groupe 2) ne pouvait l'intégrer car ils utilisaient JSX 3 (ces deux versions sont incompatibles). Après de nombreuses recherches nous avons trouvé un script qui potentiellement aurait pu faire la montée de version de 2 à 3. Malheureusement ceci n'a pas fonctionné, les erreurs étaient nombreuses et chaque résolution en entrainait d'autres. Nous nous sommes donc résolues à partir d'un nouveau projet -en JSX 3- en essayant de reprendre au maximum les fonctions de la version 1.
 
 ### Réussites
-Celles-ci furent nombreuses, à chaque user story fonctionnelles ce fut un accomplissement pour nous.
+Chaque user story fonctionnelle fut une étape de plus dans notre réussite. 
+Mais notre principale réussite à été l'adaptabilité. En effet, face au challenge de l'intégration et de la montée de version sur JSX, nous avons su nous adapter et produire une application compatible et fonctionnelle.
 
 ## Conclusion 
 
 Nous ne partions pas très sereines sur ce projet. Notre peur du langage a été un frein pour son bon déroulement.
-Nous avons néanmoins persévéré et avons pu aboutir à une réalisation dont nous sommes très satisfaites.  
+Nous avons néanmoins persévéré et avons pu aboutir à une réalisation dont nous sommes très satisfaites.
+Notre composant est à ce jour intégré à l'application et est fonctionnel
 
 
 
