@@ -66,23 +66,23 @@ L'objectif est donc pour nous atteint à 90%. Nous avons dû trouver une solutio
 ## Qualité du projet
 ### Pilotage et communication
 
-Afin d'être productif et organisé nous avons différencier la partie front et back de la partie Forum.
-Nous avons donc défini ensemble le typage de l'élément essentiel qui est le message ainsi que les différentes routes qui allaient être nécessaires. 
-Nos collègues back ont pu ainsi définir un contrat d'interface que nous avons intégré dans la partie front.
-Nous avons démarré la partie front en localhost, dans l'attente de l'adresse serveur qui hébergerait la partie back.
-Au long du développement nous nous sommes aperçus que les messages nous venait des plus ancien au plus récent. Cela nous a semblé, en terme d'expérience utilisateur, peu confortable car il fallait défiler jusqu'au dernier messages pour pouvoir voir les plus récents. Nous avons donc demandé à nos collègues de modifier le résultat de la requête afin que ce soient triés des messages les plus récents aux plus anciens.
+Afin d'être productif et organisé nous avons différencié la partie front et back de la partie Forum.
+Nous avons donc défini ensemble le typage de l'élément essentiel qui est le message ainsi que les différentes routes qui allaient être nécessaires.
+Nos collègues back ont pu ainsi définir un [contrat d'interface](https://github.com/NoSchool2K20/3ServiceForum_Back#routes-de-lapi) que nous avons intégré dans la partie front.
+Nous avons démarré la partie front en utilisant le back en localhost, dans l'attente de l'adresse serveur qui hébergerait la partie back.
+Tout au long du développement, nous nous sommes aperçus que les messages nous venaient dans l'ordre des plus anciens aux plus récents. Cela nous a semblé, en terme d'expérience utilisateur, peu confortable car il fallait défiler jusqu'au dernier message pour pouvoir voir les plus récents. Nous avons donc demandé à nos collègues de modifier le résultat de la requête afin que les messages soient triés des plus récents aux plus anciens.
 
 ### Gestion des droits
 
-   - Nous voyons que seuls l'utilisateur qui a posté un message peut le supprimer.
-   - Seuls les messages qu'un utilisateur n'a pas posté pourront être approuver ou plus approuver.
+Nous voyons que seul l'utilisateur qui a posté un message peut le supprimer.
+Seuls les messages qu'un utilisateur n'a pas posté pourront être approuvés ou désapprouvés.
 
 
 ### Tests Cypress
 
 Cypress est un framework de test automatisé permettant de reproduire des scénarii utilisateur afin de vérifier l'application fonctionne correctement, et permet d'éviter les non regressions lors du développement. Il exécute de manière automatisée diverses actions et valide les comportements attendus. 
 
-Dans notre implémentation nous avons simulé un parcours utilisateur classique, validant les user stories réalisées.
+Dans notre implémentation, nous avons simulé un parcours utilisateur classique, validant les user stories réalisées.
 1. Poster un message contenant "Test Message Cypress"
 2. Vérifier que ce message est bien ajouté à la liste des messages
 3. liker un commentaire d'un autre utilisateur
