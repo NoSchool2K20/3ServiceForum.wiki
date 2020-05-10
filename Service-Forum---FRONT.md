@@ -92,7 +92,8 @@ Dans notre implémentation nous avons simulé un parcours utilisateur classique,
 8. Vérifier qu'il n'apparait plus
 
 Exécution du scénario : 
-<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/testcypress.PNG" height="200" width="150" align="center">
+
+<img src="https://github.com/NoSchool2K20/3ServiceForum/blob/images/testcypress.PNG" height="300" align="center">
 
 
 ### Liens utiles
