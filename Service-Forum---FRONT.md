@@ -110,12 +110,12 @@ Vous trouverez [ici](https://github.com/NoSchool2K20/3ServiceForum#int%C3%A9grat
 La partie Front de ce forum est son interface. Nous nous devions de respecter les demandes fonctionnelles autant que de fournir à l'utilisateur une bonne ergonomie et un confort d'utilisation. 
 
 ### Difficultés
-     -La principale difficulté de ce projet a été la montée en compétences sur le langage ReasonReact.
+La principale difficulté de ce projet a été la montée en compétences sur le langage ReasonReact.
 
-     -Nous avions dans un premier temps créer une première version du Front qui utilisait une dépendance deprecated. Après de nombreuses recherches nous avons trouvé un script qui potentiellement aurait pu faire l'upgrade. Malheureusement ceci n'a pas fonctionné. Nous nous sommes donc résolus à partir d'un nouveau projet en essayant de reprendre au maximum les fonctions de la version 1.
+Nous avions dans un premier temps créer une première version du Front qui utilisait une dépendance deprecated. Après de nombreuses recherches nous avons trouvé un script qui potentiellement aurait pu faire l'upgrade. Malheureusement ceci n'a pas fonctionné. Nous nous sommes donc résolus à partir d'un nouveau projet en essayant de reprendre au maximum les fonctions de la version 1.
 
 ### Réussites
-     Celles-ci furent nombreuses, à chaque user story fonctionnelles ce fut un accomplissement pour nous.
+Celles-ci furent nombreuses, à chaque user story fonctionnelles ce fut un accomplissement pour nous.
 
 ## Conclusion 
 
